@@ -464,11 +464,7 @@ jobs:
             is_special: true
             property: march_native
 
-    runs-on:
-      - self-hosted
-      - linux
-      - ${{ matrix.architecture == null && 'x64' || matrix.architecture }}
-      - ${{ matrix.extra-runs-on == null && 'cpu' || matrix.extra-runs-on }}
+    runs-on: ubuntu-latest
 
     name: |
       ${{ matrix.image }} ${{ matrix.property }}
